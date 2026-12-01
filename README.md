@@ -61,20 +61,6 @@ C:\WINDOWS\SYSTEM32> miami_metro_forensics.exe --subject=yungsander
 
 ---
 
-### `VITALS_&_TELEMETRY` (GitHub Stats)
-
-<div align="center">
-
-<img src="https://vercel.app" alt="GitHub Stats" />
-
-<br />
-
-<img src="https://demolab.com" alt="GitHub Streak" />
-
-</div>
-
----
-
 <div align="center">
 
 <sub>Archived in the dark room of <a href="https://github.com/yungsander">@yungsander</a> • IG: <a href="https://www.instagram.com/yungdresan/">@yungdresan</a></sub>
