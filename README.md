@@ -45,7 +45,7 @@ C:\WINDOWS\SYSTEM32> miami_metro_forensics.exe --subject=yungsander
 
 ---
 
-### 📼 `EVIDENCE_01 // ACTIVE_CASE`
+### `EVIDENCE_01 // ACTIVE_CASE`
 
 <div align="center">
 
@@ -67,15 +67,15 @@ C:\WINDOWS\SYSTEM32> miami_metro_forensics.exe --subject=yungsander
 
 <img src="https://vercel.app" alt="GitHub Stats" />
 
+<br />
+
+<img src="https://demolab.com" alt="GitHub Streak" />
+
 </div>
 
 ---
 
 <div align="center">
-
-```text
-[ CASE_CLOSED // 00:00:00 // NO_TRACE_LEFT ]
-```
 
 <sub>Archived in the dark room of <a href="https://github.com/yungsander">@yungsander</a> • IG: <a href="https://www.instagram.com/yungdresan/">@yungdresan</a></sub>
 
